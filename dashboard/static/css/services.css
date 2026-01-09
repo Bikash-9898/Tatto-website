@@ -1,0 +1,119 @@
+/* =========================
+   Services Page
+   ========================= */
+
+#services {
+    padding: 80px 0;
+    position: relative;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    padding: 0 0 60px 0;
+}
+
+.service-card {
+    background: var(--secondary-black);
+    padding: 30px 20px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid var(--charcoal);
+    transition: all 0.8s ease;
+    cursor: default;
+    position: relative;
+}
+
+.service-card:hover {
+    border-color: var(--crimson);
+    box-shadow: 0 15px 30px rgba(220, 38, 38, 0.3);
+}
+
+.service-icon {
+    font-size: 3rem;
+    color: var(--crimson);
+    margin-bottom: 20px;
+}
+
+.service-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--gold);
+    font-weight: 700;
+}
+
+.service-card p {
+    color: var(--light-gray);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.service-card .description-text {
+    max-height: 4.5em;
+    overflow: hidden;
+    line-height: 1.5;
+    transition: max-height 0.3s ease;
+}
+
+.service-card .description-text::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1.5em;
+    background: linear-gradient(transparent, rgba(40, 40, 40, 1));
+}
+
+.read-more-btn {
+    display: block;
+    margin-top: 10px;
+    color: var(--crimson);
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+    background: none;
+    border: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    #services {
+        padding: 60px 20px;
+    }
+    .service-card {
+        padding: 30px 20px;
+    }
+    .service-title {
+        font-size: 1.4rem;
+    }
+    .service-card p {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .service-card {
+        padding: 20px 15px;
+    }
+    .service-title {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .service-card {
+        padding: 20px 15px;
+    }
+    .service-title {
+        font-size: 1.2rem;
+    }
+    .service-card p {
+        font-size: 0.95rem;
+    }
+}
+

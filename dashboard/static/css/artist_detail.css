@@ -1,0 +1,152 @@
+/* =========================
+   Artist Detail Page
+   ========================= */
+
+.artist-bio .bio-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    background: rgba(26, 26, 26, 0.85);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(220, 38, 38, 0.3);
+    border: 1px solid var(--charcoal);
+    text-align: center;
+}
+
+/* Bio text inside the container */
+.artist-bio .bio-content p {
+    white-space: pre-line;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    word-break: break-word;
+    text-align: center;
+    max-width: 100%;
+}
+
+/* Artist image styling */
+.bio-image {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid var(--gold);
+    object-fit: cover;
+    box-shadow: 0 0 15px var(--gold-glow);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bio-image:hover {
+    border-color: var(--crimson);
+    box-shadow: 0 0 25px var(--crimson-glow);
+}
+
+/* Text below the image */
+.bio-text {
+    color: var(--white);
+}
+
+/* Heading about artist */
+.bio-text h2 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 2.4rem;
+    margin-bottom: 15px;
+    color: var(--gold);
+    letter-spacing: 2px;
+}
+
+/* Artist bio paragraph */
+.bio-text p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--light-gray);
+    margin-bottom: 25px;
+}
+
+/* Social icons container */
+.bio-text .social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Individual social icon links */
+.bio-text .social-icons a {
+    color: var(--gray);
+    font-size: 1.8rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.bio-text .social-icons a:hover,
+.bio-text .social-icons a:focus {
+    color: var(--gold);
+    transform: scale(1.3);
+    text-shadow: 0 0 8px var(--gold-glow);
+    outline: none;
+}
+
+/* Back button container */
+.back-button {
+    max-width: 700px;
+    margin: 30px auto 60px;
+    text-align: center;
+}
+
+.back-button .btn {
+    background: var(--crimson);
+    color: var(--white);
+    padding: 12px 40px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 8px 20px rgba(220, 38, 38, 0.4);
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.back-button .btn:hover,
+.back-button .btn:focus {
+    background: #b91c1c;
+    transform: translateY(-3px);
+    outline: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .artist-bio .bio-content {
+        padding: 30px 15px;
+        gap: 25px;
+        max-width: 100%;
+    }
+    .bio-image {
+        width: 150px;
+        height: 150px;
+    }
+    .bio-text h2 {
+        font-size: 2rem;
+    }
+    .bio-text p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .bio-image {
+        width: 130px;
+        height: 130px;
+    }
+    .bio-text h2 {
+        font-size: 1.8rem;
+    }
+    .bio-text p {
+        font-size: 0.95rem;
+    }
+    .back-button .btn {
+        padding: 10px 30px;
+        font-size: 1rem;
+    }
+}
+

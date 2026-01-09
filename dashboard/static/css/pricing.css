@@ -1,0 +1,129 @@
+/* =========================
+   Pricing Page
+   ========================= */
+
+.pricing-section {
+    padding: 0 0 60px 0;
+    background: var(--secondary-black);
+    color: var(--white);
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    padding: 0 0 60px 0;
+}
+
+.pricing-card {
+    background: rgba(26, 26, 26, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px 30px;
+    border: 1px solid var(--charcoal);
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    box-shadow: 0 0 0 transparent;
+    cursor: default;
+    outline-offset: 3px;
+}
+
+.pricing-card:focus,
+.pricing-card:hover {
+    border-color: var(--crimson);
+    box-shadow: 0 15px 40px rgba(220, 38, 38, 0.3);
+    transform: translateY(-8px);
+    outline: none;
+}
+
+.pricing-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.pricing-duration {
+    color: var(--gray);
+    margin-bottom: 20px;
+    font-style: italic;
+    font-size: 1rem;
+}
+
+.pricing-price {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--crimson);
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.pricing-features {
+    list-style: none;
+    margin-bottom: 30px;
+    padding: 0;
+    color: var(--light-gray);
+    text-align: left;
+}
+
+.pricing-features li {
+    padding: 8px 0;
+    position: relative;
+    padding-left: 28px;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.pricing-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--gold);
+    font-weight: bold;
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+#pricing .book-now {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    background-color: var(--crimson);
+    color: white;
+    border-radius: 5px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .pricing-card {
+        padding: 30px 20px;
+    }
+    .pricing-price {
+        font-size: 2.4rem;
+    }
+    .pricing-title {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+    .pricing-card {
+        padding: 25px 15px;
+    }
+    .btn-primary {
+        padding: 12px 20px;
+        font-size: 1rem;
+        max-width: 100%;
+    }
+}
+
