@@ -1144,5 +1144,486 @@
         padding: 12px;
         font-size: 0.95rem;
     }
+    
+    /* Aftercare Section Mobile */
+    .aftercare-grid {
+        grid-template-columns: 1fr;
+    }
+    .aftercare-card {
+        padding: 25px;
+    }
+    .aftercare-card h3 {
+        font-size: 1.3rem;
+    }
+    .list-text {
+        font-size: 0.85rem;
+    }
+    .timeline-items {
+        grid-template-columns: 1fr;
+    }
+    .timeline-item {
+        padding: 15px;
+    }
+    .aftercare-contact-note {
+        padding: 15px;
+        font-size: 0.9rem;
+    }
+}
+
+/* =========================
+   Tattoo Aftercare Section
+   ========================= */
+
+.aftercare-section {
+    padding: 100px 0 80px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Decorative background elements */
+.aftercare-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(220, 38, 38, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.aftercare-section::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -5%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(251, 191, 36, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.aftercare-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Grid Layout */
+.aftercare-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+/* Aftercare Cards */
+.aftercare-card {
+    background: rgba(40, 40, 40, 0.85);
+    border-radius: 15px;
+    padding: 35px 30px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+}
+
+.aftercare-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Card Header with Icon */
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-header i {
+    font-size: 2rem;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.dos-header i {
+    color: #10b981;
+    background: rgba(16, 185, 129, 0.15);
+}
+
+.donts-header i {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.15);
+}
+
+.card-header h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.dos-header h3 {
+    color: #10b981;
+    text-shadow: 0 0 10px rgba(16, 185, 129, 0.3);
+}
+
+.donts-header h3 {
+    color: #ef4444;
+    text-shadow: 0 0 10px rgba(239, 68, 68, 0.3);
+}
+
+/* Aftercare List */
+.aftercare-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.aftercare-list li {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 18px;
+    align-items: flex-start;
+    padding: 12px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    transition: all 0.3s ease;
+}
+
+.aftercare-list li:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateX(5px);
+}
+
+.aftercare-list li:last-child {
+    margin-bottom: 0;
+}
+
+.list-icon {
+    flex-shrink: 0;
+    font-weight: 700;
+    font-size: 1.1rem;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.dos-card .list-icon {
+    color: #10b981;
+    background: rgba(16, 185, 129, 0.2);
+}
+
+.donts-card .list-icon {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.2);
+}
+
+.list-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--light-gray);
+    flex: 1;
+}
+
+.list-text strong {
+    color: var(--white);
+    font-weight: 600;
+}
+
+/* Healing Timeline */
+.healing-timeline {
+    background: rgba(40, 40, 40, 0.7);
+    border-radius: 15px;
+    padding: 50px 40px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    margin-bottom: 40px;
+    backdrop-filter: blur(10px);
+}
+
+.timeline-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+    letter-spacing: 0.5px;
+    color: var(--gold);
+    text-shadow: 0 0 10px rgba(251, 191, 36, 0.3);
+}
+
+.timeline-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.timeline-item {
+    text-align: center;
+    padding: 25px 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.timeline-item:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateY(-8px);
+    border-color: rgba(251, 191, 36, 0.3);
+}
+
+.timeline-marker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 15px;
+    background: linear-gradient(135deg, var(--crimson), var(--gold));
+    border-radius: 50%;
+    box-shadow: 0 8px 20px rgba(220, 38, 38, 0.3);
+    font-weight: 700;
+    color: var(--white);
+}
+
+.marker-number {
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.marker-unit {
+    font-size: 0.7rem;
+    opacity: 0.9;
+    margin-top: 2px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.timeline-item p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--light-gray);
+    margin: 0;
+}
+
+.timeline-item p strong {
+    color: var(--white);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Aftercare Contact Note */
+.aftercare-contact-note {
+    background: linear-gradient(135deg, rgba(220, 38, 38, 0.15), rgba(251, 191, 36, 0.1));
+    border: 1px solid rgba(220, 38, 38, 0.3);
+    border-radius: 12px;
+    padding: 25px;
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    backdrop-filter: blur(10px);
+}
+
+.aftercare-contact-note i {
+    font-size: 1.5rem;
+    color: var(--crimson);
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+.aftercare-contact-note p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--light-gray);
+    margin: 0;
+}
+
+.aftercare-contact-note p strong {
+    color: var(--white);
+}
+
+/* Responsive Design for Aftercare */
+@media (max-width: 768px) {
+    .aftercare-section {
+        padding: 60px 20px 40px;
+    }
+    
+    .aftercare-grid {
+        gap: 30px;
+    }
+    
+    .aftercare-card {
+        padding: 25px 20px;
+    }
+    
+    .card-header {
+        margin-bottom: 20px;
+        padding-bottom: 15px;
+    }
+    
+    .card-header i {
+        font-size: 1.6rem;
+        width: 40px;
+        height: 40px;
+    }
+    
+    .card-header h3 {
+        font-size: 1.2rem;
+    }
+    
+    .aftercare-list li {
+        gap: 12px;
+        margin-bottom: 14px;
+        padding: 10px;
+    }
+    
+    .list-text {
+        font-size: 0.9rem;
+    }
+    
+    .healing-timeline {
+        padding: 30px 25px;
+    }
+    
+    .timeline-title {
+        font-size: 1.3rem;
+        margin-bottom: 30px;
+    }
+    
+    .timeline-items {
+        gap: 20px;
+    }
+    
+    .timeline-item {
+        padding: 20px 15px;
+    }
+    
+    .timeline-marker {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .marker-number {
+        font-size: 1.5rem;
+    }
+    
+    .aftercare-contact-note {
+        padding: 18px;
+        gap: 12px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .aftercare-section {
+        padding: 40px 15px 30px;
+    }
+    
+    .aftercare-grid {
+        gap: 20px;
+    }
+    
+    .aftercare-card {
+        padding: 20px 15px;
+    }
+    
+    .card-header {
+        gap: 10px;
+    }
+    
+    .card-header i {
+        font-size: 1.4rem;
+        width: 36px;
+        height: 36px;
+    }
+    
+    .card-header h3 {
+        font-size: 1.1rem;
+    }
+    
+    .aftercare-list li {
+        gap: 10px;
+        margin-bottom: 12px;
+        padding: 8px;
+    }
+    
+    .list-icon {
+        width: 20px;
+        height: 20px;
+        font-size: 0.9rem;
+    }
+    
+    .list-text {
+        font-size: 0.85rem;
+    }
+    
+    .healing-timeline {
+        padding: 20px 15px;
+    }
+    
+    .timeline-title {
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+    }
+    
+    .timeline-items {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .timeline-marker {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .marker-number {
+        font-size: 1.3rem;
+    }
+    
+    .marker-unit {
+        font-size: 0.65rem;
+    }
+    
+    .timeline-item p {
+        font-size: 0.85rem;
+    }
+    
+    .aftercare-contact-note {
+        padding: 15px;
+        gap: 10px;
+    }
+    
+    .aftercare-contact-note i {
+        font-size: 1.2rem;
+    }
+    
+    .aftercare-contact-note p {
+        font-size: 0.85rem;
+    }
 }
 
